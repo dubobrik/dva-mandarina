@@ -24,12 +24,23 @@
   @media (max-width: 700px) {
     .heroes, .card { grid-template-columns: 1fr; }
   }
+  .klipy { grid-column: 1 / -1; border-top: 1px solid #28303b; padding-top: 14px; }
+  .kt { font-size: 13px; color: #7fd88f; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; margin-bottom: 4px; }
+  .klipy .sov { color: #f0be6a; margin: 0 0 12px; font-size: 14.5px; } .klipy.wait .sov { color: #8c98a8; }
+  .row { display: flex; gap: 14px; flex-wrap: wrap; } figure { margin: 0; flex: 1 1 260px; max-width: 420px; }
+  video { width: 100%; border-radius: 12px; background: #000; max-height: 620px; display: block; }
+  figcaption { margin-bottom: 6px; color: #cbd2df; font-size: 14px; font-weight: 600; } figcaption b { color: #7fd88f; }
+  .pick { margin-top: 8px; width: 100%; padding: 12px; border-radius: 10px; border: 1px solid #3a4150; background: #222933; color: #eef0f4; font-size: 16px; cursor: pointer; }
+  .pick.on { background: #2f7d43; border-color: #57c271; font-weight: 700; }
+  .bar { position: sticky; bottom: 0; background: #0d0f12ee; padding: 12px; border-radius: 12px; margin-top: 24px; display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+  .bar code { flex: 1; color: #7fd88f; font-size: 15px; } .bar button { padding: 12px 16px; border-radius: 10px; border: 0; background: #f0be6a; color: #111; font-weight: 700; font-size: 15px; }
 </style>
 </head>
 <body>
 <div class="wrap">
   <h1>Раскадровка «Два мандарина» (Новогоднее перемирие)</h1>
   <p class="sub">14 стартовых кадров 9:16 (~82 сек) · формат Reels / Shorts / VK Клипы / статус WhatsApp · проверка до генерации видеоклипов</p>
+<p class="sub"><b>Клипы готовы: 5 из 14.</b> Под каждым кадром оба варианта клипа и мой совет. Жми «Беру» под понравившимся, внизу соберётся строка «1B, 2A…», кнопка «Скопировать выбор» копирует её для чата Claude. Выбор запоминается в этом браузере.</p>
   <div class="heroes">
     <div class="hero"><img src="list-artem.jpg" alt="Артём"><div class="hero-cap">Артём (27 лет · форма РФ EMR «Цифра»)</div></div>
     <div class="hero"><img src="list-mihaylo.jpg" alt="Михайло"><div class="hero-cap">Михайло (25 лет · форма Украины ММ-14 «Пиксель»)</div></div>
@@ -43,6 +54,7 @@
         <p class="vis">Ночь 31 декабря, холодный синий блиндаж и тёплая свеча. Артём достаёт из посылки два ярко-оранжевых мандарина и фото семьи у ёлки, затем бережно убирает мандарины в карман.</p>
         <div class="aud">За кадром: «31 декабря. По разные стороны одной зимы…»</div>
       </div>
+      <div class="klipy"><div class="kt">Клипы</div><p class="sov">Твой готовый клип. Артём смотрит на мандарины, улыбается, к концу сводит их к груди. Лицо и форма как на кадре. Звука почти нет (тишина), фон добавим на монтаже.</p><div class="row"><figure><figcaption>Вариант B · 8.0 с · <b>мой совет</b></figcaption><video src="../klipy/k1-B.mp4?v=1797682565" controls playsinline preload="metadata"></video><button class="pick" data-n="1" data-v="B">Беру 1B</button></figure></div></div>
     </div>
     <div class="card">
       <div class="img-col"><img src="02.jpg" alt="Песня с другой стороны" loading="lazy"></div>
@@ -52,6 +64,7 @@
         <p class="vis">Блиндаж напротив. Михайло в форме ММ-14 сидит у края окопа с металлической кружкой горячего чая (идёт пар), смотрит на снег и тихо начинает петь.</p>
         <div class="aud">Михайло (поёт тихо): «В лесу родилась ёлочка… в лесу она росла…»</div>
       </div>
+      <div class="klipy"><div class="kt">Клипы</div><p class="sov">Оба поют точно: «В лесу родилась ёлочка, в лесу она росла», лишних слов нет (проверено распознаванием речи). B (10 с) как в сценарии: смотрит вверх на снег, лицо мягче; в последние 2 с кружка уходит вниз к краю кадра, этот хвост обрежем. A (8 с): поёт с закрытыми глазами, кружка ровно, пар сильнее.</p><div class="row"><figure><figcaption>Вариант A · 8.0 с</figcaption><video src="../klipy/k2-A.mp4?v=1797682565" controls playsinline preload="metadata"></video><button class="pick" data-n="2" data-v="A">Беру 2A</button></figure><figure><figcaption>Вариант B · 10.1 с · <b>мой совет</b></figcaption><video src="../klipy/k2-B.mp4?v=1797682565" controls playsinline preload="metadata"></video><button class="pick" data-n="2" data-v="B">Беру 2B</button></figure></div></div>
     </div>
     <div class="card">
       <div class="img-col"><img src="03.jpg" alt="Эхо через снег" loading="lazy"></div>
@@ -61,6 +74,7 @@
         <p class="vis">Артём в своём окопе замирает, прислушивается. Товарищ рядом удивлённо поднимает глаза. Артём мягко улыбается и подхватывает следующую строчку.</p>
         <div class="aud">Артём (поёт мягко): «Зимой и летом стройная… зелёная была…»</div>
       </div>
+      <div class="klipy"><div class="kt">Клипы</div><p class="sov">Оба поют точно: «Зимой и летом стройная, зелёная была», лишних слов нет. B (8 с) ближе к сценарию: сначала слушает, потом тёплая понимающая улыбка и поёт, поворачивая голову к полю. A (10 с): поёт с удивлённым, почти восторженным лицом, товарищ сзади смотрит вверх. Оба: два человека, оружия нет.</p><div class="row"><figure><figcaption>Вариант A · 10.1 с</figcaption><video src="../klipy/k3-A.mp4?v=1797682735" controls playsinline preload="metadata"></video><button class="pick" data-n="3" data-v="A">Беру 3A</button></figure><figure><figcaption>Вариант B · 8.0 с · <b>мой совет</b></figcaption><video src="../klipy/k3-B.mp4?v=1797682735" controls playsinline preload="metadata"></video><button class="pick" data-n="3" data-v="B">Беру 3B</button></figure></div></div>
     </div>
     <div class="card">
       <div class="img-col"><img src="04.jpg" alt="Безоружный шаг" loading="lazy"></div>
@@ -70,6 +84,7 @@
         <p class="vis">Светлое морозное утро 1 января. Издалека снова еле слышен мотив песни. Артём глубоко выдыхает и медленно поднимается из окопа с пустыми руками.</p>
         <div class="aud">Без слов (далёкий мотив песни, хруст снега, тихое фортепиано)</div>
       </div>
+      <div class="klipy wait"><div class="kt">Клипы</div><p class="sov">Ещё генерируется в Arena.</p></div>
     </div>
     <div class="card">
       <div class="img-col"><img src="05.jpg" alt="Навстречу" loading="lazy"></div>
@@ -79,6 +94,7 @@
         <p class="vis">Михайло видит безоружного Артёма. Двое товарищей рядом напрягаются, но Михайло мягко кладёт ладонь на плечо ближайшему и выходит навстречу с пустыми руками.</p>
         <div class="aud">Михайло: «Стой… он без оружия»</div>
       </div>
+      <div class="klipy wait"><div class="kt">Клипы</div><p class="sov">Ещё генерируется в Arena.</p></div>
     </div>
     <div class="card">
       <div class="img-col"><img src="06.jpg" alt="Посреди поля (масштабный план)" loading="lazy"></div>
@@ -88,6 +104,7 @@
         <p class="vis">Сильно удалённый масштабный план огромной снежной ничейной полосы: блиндажи очень далеко по краям, ряды бетонных «зубов дракона» и колючая проволока. Посреди этого масштаба стоят Артём и Михайло — короткая пауза и рукопожатие.</p>
         <div class="aud">Артём: «С Новым годом…» · Михайло: «С Новым годом»</div>
       </div>
+      <div class="klipy wait"><div class="kt">Клипы</div><p class="sov">Ещё генерируется в Arena.</p></div>
     </div>
     <div class="card">
       <div class="img-col"><img src="07.jpg" alt="Лёд растаял" loading="lazy"></div>
@@ -97,6 +114,7 @@
         <p class="vis">Из обоих окопов выходят ещё по 2 бойца без оружия (в форме EMR и ММ-14). Все подходят, жмут руки, улыбаются.</p>
         <div class="aud">Без слов (живой негромкий смех, музыка становится теплее)</div>
       </div>
+      <div class="klipy wait"><div class="kt">Клипы</div><p class="sov">Ещё генерируется в Arena.</p></div>
     </div>
     <div class="card">
       <div class="img-col"><img src="08.jpg" alt="Футбол на снегу" loading="lazy"></div>
@@ -106,6 +124,7 @@
         <p class="vis">Крупно в центре кадра потрёпанный футбольный мяч. Артём с улыбкой отдаёт пас (брызги снега), Михайло смеясь принимает.</p>
         <div class="aud">Без слов (азарт, смех и тёплая музыка)</div>
       </div>
+      <div class="klipy wait"><div class="kt">Клипы</div><p class="sov">Ещё генерируется в Arena.</p></div>
     </div>
     <div class="card">
       <div class="img-col"><img src="09.jpg" alt="Сигнал возвращаться" loading="lazy"></div>
@@ -115,6 +134,7 @@
         <p class="vis">Открытое зимнее поле без ворот, вдалеке на горизонте видны «зубы дракона» и колючая проволока. В небе вспыхивает одинокая красная сигнальная ракета. Мяч замирает, смех стихает.</p>
         <div class="aud">Без слов (резкий переход в тишину)</div>
       </div>
+      <div class="klipy wait"><div class="kt">Клипы</div><p class="sov">Ещё генерируется в Arena.</p></div>
     </div>
     <div class="card">
       <div class="img-col"><img src="10.jpg" alt="Тайный жест (крупный план)" loading="lazy"></div>
@@ -124,6 +144,7 @@
         <p class="vis">Короткое прощание плечом к плечу. Крупный план: чёрная перчатка Артёма незаметно опускает ярко-оранжевый мандарин в открытый боковой карман светлой куртки Михайло.</p>
         <div class="aud">Без слов</div>
       </div>
+      <div class="klipy wait"><div class="kt">Клипы</div><p class="sov">Ещё генерируется в Arena.</p></div>
     </div>
     <div class="card">
       <div class="img-col"><img src="11.jpg" alt="Обратно в тишину" loading="lazy"></div>
@@ -133,6 +154,7 @@
         <p class="vis">То же морозное утро, снег усиливается. Две небольшие группы медленно расходятся в разные стороны, на снегу остаётся забытый мяч. Михайло в последний раз оглядывается.</p>
         <div class="aud">Без слов (только ветер и хруст снега)</div>
       </div>
+      <div class="klipy wait"><div class="kt">Клипы</div><p class="sov">Ещё генерируется в Arena.</p></div>
     </div>
     <div class="card">
       <div class="img-col"><img src="12.jpg" alt="Находка в кармане" loading="lazy"></div>
@@ -142,6 +164,7 @@
         <p class="vis">Утренний полумрак блиндажа Михайло. Он опускает руку в карман — замирает и достаёт ярко-оранжевый мандарин. На глазах блестят слёзы, появляется светлая улыбка.</p>
         <div class="aud">Без слов (кульминация фортепиано и струнных)</div>
       </div>
+      <div class="klipy wait"><div class="kt">Клипы</div><p class="sov">Ещё генерируется в Arena.</p></div>
     </div>
     <div class="card">
       <div class="img-col"><img src="13.jpg" alt="Зеркальный финал" loading="lazy"></div>
@@ -151,6 +174,7 @@
         <p class="vis">Зеркальный крупный план Артёма в его блиндаже со вторым таким же мандарином на ладони и мягкой улыбкой.</p>
         <div class="aud">Еле слышно возвращается тихий мотив «В лесу родилась ёлочка…»</div>
       </div>
+      <div class="klipy"><div class="kt">Клипы</div><p class="sov">Немой клип: Артём один, в ладони один мандарин. B (8 с) как в сценарии: около 3-й секунды медленно моргает, тёплая спокойная улыбка, почти тишина. A (10 с): улыбается почти с самого начала, медленно моргает ближе к концу. В A есть звук, похожий на неразборчивое слово, но звук немых клипов на монтаже всё равно заменим фоном.</p><div class="row"><figure><figcaption>Вариант A · 10.0 с</figcaption><video src="../klipy/k13-A.mp4?v=1797682879" controls playsinline preload="metadata"></video><button class="pick" data-n="13" data-v="A">Беру 13A</button></figure><figure><figcaption>Вариант B · 8.0 с · <b>мой совет</b></figcaption><video src="../klipy/k13-B.mp4?v=1797682879" controls playsinline preload="metadata"></video><button class="pick" data-n="13" data-v="B">Беру 13B</button></figure></div></div>
     </div>
     <div class="card">
       <div class="img-col"><img src="14.jpg" alt="«МИР» (финальная точка)" loading="lazy"></div>
@@ -160,7 +184,18 @@
         <p class="vis">Пустое заснеженное поле, падает снег. Камера приближается к ряду бетонных «зубов дракона» и колючей проволоке — на грани передней пирамиды крупно видна красная надпись с потёками (как кровь): «МИР».</p>
         <div class="aud">Последние ноты фортепиано затухают в тишине · Титр: «Мы помним одни и те же песни»</div>
       </div>
+      <div class="klipy"><div class="kt">Клипы</div><p class="sov">Оба без людей и без речи, надпись «МИР» не плывёт. A (10 с): медленный ровный наезд, всё слово с потёками целиком в кадре до конца, видно поле «зубов дракона» и рассвет. B (10 с): наезд сильнее, к концу буква «Р» упирается в правый край, поле почти уходит из кадра.</p><div class="row"><figure><figcaption>Вариант A · 10.1 с · <b>мой совет</b></figcaption><video src="../klipy/k14-A.mp4?v=1797682565" controls playsinline preload="metadata"></video><button class="pick" data-n="14" data-v="A">Беру 14A</button></figure><figure><figcaption>Вариант B · 10.0 с</figcaption><video src="../klipy/k14-B.mp4?v=1797682565" controls playsinline preload="metadata"></video><button class="pick" data-n="14" data-v="B">Беру 14B</button></figure></div></div>
     </div>
+<div class="bar"><code id="out">ничего не выбрано</code><button id="copy">Скопировать выбор</button></div>
 </div>
+<script>
+const KEY="mandariny-vybor";let s=JSON.parse(localStorage.getItem(KEY)||"{}");
+function draw(){document.querySelectorAll(".pick").forEach(b=>b.classList.toggle("on",s[b.dataset.n]===b.dataset.v));
+const t=Object.keys(s).sort((a,b)=>a-b).map(n=>n+s[n]).join(", ");document.getElementById("out").textContent=t||"ничего не выбрано";}
+document.querySelectorAll(".pick").forEach(b=>b.onclick=()=>{s[b.dataset.n]=b.dataset.v;localStorage.setItem(KEY,JSON.stringify(s));draw();});
+document.getElementById("copy").onclick=()=>{const t="Два мандарина, выбор: "+document.getElementById("out").textContent;
+(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>alert("Скопировано: "+t),()=>prompt("Скопируй вручную:",t));};
+draw();
+</script>
 </body>
 </html>
