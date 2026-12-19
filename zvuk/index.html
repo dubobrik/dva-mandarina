@@ -1,0 +1,43 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>«Два мандарина» - музыка и голос</title>
+<style>
+body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:#111418;color:#eef2f6;margin:0;padding:18px;line-height:1.45}
+.wrap{max-width:900px;margin:0 auto}h1{font-size:24px;margin:0 0 6px}h2{font-size:19px;margin:28px 0 8px;color:#f6a04d}
+.lead{color:#9aa7b8;margin:0 0 10px}.card{background:#191e24;border:1px solid #28303b;border-radius:14px;padding:14px;margin-bottom:14px}
+.card h3{margin:0 0 4px;font-size:17px}.card p{margin:0 0 10px;color:#c7d2df;font-size:14.5px}audio{width:100%}
+.row{display:flex;gap:14px;flex-wrap:wrap}.row .card{flex:1 1 240px;max-width:420px}video{width:100%;border-radius:10px;background:#000;max-height:600px}
+.pick{margin-top:10px;width:100%;padding:12px;border-radius:10px;border:1px solid #3a4150;background:#222933;color:#eef0f4;font-size:16px;cursor:pointer}
+.pick.on{background:#2f7d43;border-color:#57c271;font-weight:700}
+.bar{position:sticky;bottom:0;background:#0d0f12ee;padding:12px;border-radius:12px;margin-top:24px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.bar code{flex:1;color:#7fd88f;font-size:15px}.bar button{padding:12px 16px;border-radius:10px;border:0;background:#f0be6a;color:#111;font-weight:700;font-size:15px}
+a{color:#f0be6a}
+</style></head><body><div class="wrap">
+<h1>«Два мандарина»: музыка и голос в финале</h1>
+<p class="lead">Твой выбор клипов: 1B, 2B, 3A, 4A, 5A, 6A, 7B, 8B, 9A, 10A, 11B, 12B, 13A, 14B. <a href="../raskadrovka/">Раскадровка с клипами</a></p>
+
+<h2>1. Музыка (по 30 с, громкость у всех одинаковая)</h2>
+<p class="lead">Все четыре трека новые, в прошлых мультиках не звучали. Сток Mixkit (бесплатная лицензия, можно в Instagram и ВК). Музыка пойдёт под весь ролик: тише под песню и реплики (клипы 2, 3, 5, 6) и в полную силу на немых клипах.</p>
+<div class="card"><h3>М1 · Classical 7 (Jonny S.)</h3><p>Фортепиано, грустно и нежно, во второй половине отрывка мелодия поднимается.</p><audio src="proba-714.mp3" controls preload="none"></audio><button class="pick" data-g="m" data-v="М1">Беру М1</button></div>
+<div class="card"><h3>М2 · Skyline (Eugenio Mininni)</h3><p>Фортепиано со струнными, плотнее и кинематографичнее, грусть с надеждой.</p><audio src="proba-601.mp3" controls preload="none"></audio><button class="pick" data-g="m" data-v="М2">Беру М2</button></div>
+<div class="card"><h3>М3 · Life's a Movie (Arulo)</h3><p>Фортепиано и струнные, тёплая надежда, светлее остальных.</p><audio src="proba-322.mp3" controls preload="none"></audio><button class="pick" data-g="m" data-v="М3">Беру М3</button></div>
+<div class="card"><h3>М4 · Staring at the Night Sky (Alejandro Magaña)</h3><p>Фортепиано и струнные, ночное, самое громкое и насыщенное из четырёх.</p><audio src="proba-168.mp3" controls preload="none"></audio><button class="pick" data-g="m" data-v="М4">Беру М4</button></div>
+
+<h2>2. Мужской голос на кадре «МИР»: «Мы помним… одни и те же песни»</h2>
+<p class="lead">Клип 14B, голос вступает на 4-й секунде (музыки здесь пока нет, только ветер клипа). Все четыре произносят фразу верно (проверено распознаванием речи). Это голоса ElevenLabs: русские голоса там на бесплатном тарифе закрыты, работают встроенные, у них может быть лёгкий акцент. Слушай, где акцента не слышно и где грусть естественная.</p>
+<div class="row">
+<div class="card"><h3>Г-А · Brian</h3><p>Низкий, мягкий, с паузой после «помним».</p><video src="golos-A-brian.mp4" controls playsinline preload="metadata"></video><button class="pick" data-g="g" data-v="Г-А">Беру Г-А</button></div>
+<div class="card"><h3>Г-Б · George</h3><p>Рассказчик; интонация в конце может звучать как вопрос.</p><video src="golos-B-george.mp4" controls playsinline preload="metadata"></video><button class="pick" data-g="g" data-v="Г-Б">Беру Г-Б</button></div>
+<div class="card"><h3>Г-В · Bill</h3><p>Самый взрослый, пожилой, медленнее всех (3 с).</p><video src="golos-C-bill.mp4" controls playsinline preload="metadata"></video><button class="pick" data-g="g" data-v="Г-В">Беру Г-В</button></div>
+<div class="card"><h3>Г-Г · Daniel</h3><p>Ровный, сдержанный, тише остальных.</p><video src="golos-D-daniel.mp4" controls playsinline preload="metadata"></video><button class="pick" data-g="g" data-v="Г-Г">Беру Г-Г</button></div>
+</div>
+<div class="bar"><code id="out">ничего не выбрано</code><button id="copy">Скопировать выбор</button></div>
+</div><script>
+const KEY="mandariny-zvuk";let s=JSON.parse(localStorage.getItem(KEY)||"{}");
+function draw(){document.querySelectorAll(".pick").forEach(b=>b.classList.toggle("on",s[b.dataset.g]===b.dataset.v));
+document.getElementById("out").textContent=[s.m,s.g].filter(Boolean).join(", ")||"ничего не выбрано";}
+document.querySelectorAll(".pick").forEach(b=>b.onclick=()=>{s[b.dataset.g]=b.dataset.v;localStorage.setItem(KEY,JSON.stringify(s));draw();});
+document.querySelectorAll("audio,video").forEach(m=>m.addEventListener("play",()=>document.querySelectorAll("audio,video").forEach(o=>{if(o!==m)o.pause()})));
+document.getElementById("copy").onclick=()=>{const t="Два мандарина, звук: "+document.getElementById("out").textContent;
+(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>alert("Скопировано: "+t),()=>prompt("Скопируй вручную:",t));};
+draw();
+</script></body></html>
