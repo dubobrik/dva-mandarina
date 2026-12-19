@@ -1,0 +1,54 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>«Два мандарина» - черновик монтажа</title>
+<style>
+body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:#111418;color:#eef2f6;margin:0;padding:18px;line-height:1.45}
+.wrap{max-width:900px;margin:0 auto}h1{font-size:24px;margin:0 0 6px}h2{font-size:19px;margin:28px 0 8px;color:#f6a04d}
+.lead{color:#9aa7b8;margin:0 0 10px}.card{background:#191e24;border:1px solid #28303b;border-radius:14px;padding:14px;margin-bottom:14px}
+.card h3{margin:0 0 4px;font-size:17px}.card p{margin:0 0 10px;color:#c7d2df;font-size:14.5px}
+.row{display:flex;gap:14px;flex-wrap:wrap}.row .card{flex:1 1 260px;max-width:430px}video{width:100%;border-radius:10px;background:#000;max-height:80vh}
+pre{white-space:pre-wrap;background:#0d0f12;border-radius:10px;padding:12px;font-size:16px;margin:0 0 10px}
+button{padding:11px 14px;border-radius:10px;border:0;background:#f0be6a;color:#111;font-weight:700;font-size:15px;cursor:pointer}
+a{color:#f0be6a}table{width:100%;border-collapse:collapse;font-size:15px}td{border-bottom:1px solid #28303b;padding:7px 6px;vertical-align:top}td:first-child{color:#9aa7b8;white-space:nowrap;width:1%}
+</style></head><body><div class="wrap">
+<h1>«Два мандарина»: черновик монтажа v1</h1>
+<p class="lead">91 секунда, 1080×1920. Клипы 1B 2B 3A 4A 5A 6A 7B 8B 9A 10A 11B 12B 13A 14B, музыка М1, голос Н1 в финале. <a href="../raskadrovka/">Раскадровка</a></p>
+
+<div class="row">
+<div class="card"><h3>Основной: без текста</h3><p>Как ты сказала: никакого текста в кадре. Слова «МИР» на бетоне остаются, это часть картинки.</p>
+<video src="dva-mandarina-v1-web.mp4" poster="poster.jpg" controls playsinline preload="metadata"></video></div>
+<div class="card"><h3>Предложение: с подписями песни и фраз</h3><p>Только то, что звучит: строки «Ёлочки», «Стой… он без оружия», «С Новым годом…» и фраза финала. Подписи нужны тем, кто смотрит без звука. Если не нравится, остаётся основной.</p>
+<video src="dva-mandarina-v1-sub-web.mp4" poster="poster.jpg" controls playsinline preload="metadata"></video></div>
+</div>
+<p class="lead">На странице лёгкие копии 720p для быстрого просмотра. Файл 1080×1920 для выкладки: <a href="dva-mandarina-v1-45mb.mp4" download>скачать (43 МБ, без текста)</a>.</p>
+
+<h2>Подпись для Instagram</h2>
+<div class="card"><h3>Как ты просила</h3>
+<pre id="p1">Мир и война
+
+#мир #война #миривойна #перемирие #новыйгод</pre>
+<button data-c="p1">Скопировать</button>
+<p style="margin-top:10px">Проверка подписи: КРАСНЫЙ. Подпись короткая, поэтому хэштеги попадают в первую строку ленты до «ещё», и в ней нет обращения к зрителю.</p></div>
+<div class="card"><h3>Предложение: хэштеги в первый комментарий + вопрос зрителю</h3>
+<pre id="p2">Мир и война
+А ты помнишь, с кем пел «В лесу родилась ёлочка»?</pre>
+<button data-c="p2">Скопировать подпись</button>
+<p style="margin-top:10px">Проверка подписи: ЗЕЛЁНЫЙ. Хэштеги отдельным первым комментарием сразу после выкладки:</p>
+<pre id="p3">#мир #война #миривойна #перемирие #новыйгод</pre>
+<button data-c="p3">Скопировать хэштеги</button></div>
+
+<h2>Что сделано на монтаже</h2>
+<table>
+<tr><td>Звук</td><td>Песню и фразы оставил из клипов 2, 3, 5, 6. В остальных клипах звук Arena (музыка, смех, вздох) убран, под ними только М1</td></tr>
+<tr><td>Музыка М1</td><td>Громко на немых клипах, под песней и фразами тише (−23 LUFS), под голосом финала тоже тише, в конце затухает за 3,5 с</td></tr>
+<tr><td>Голос Н1</td><td>На кадре «МИР» с 84-й секунды, «Мы помним одни и те же песни», к концу затихает</td></tr>
+<tr><td>4A</td><td>Обрезан до 3,8 с: дальше камера срезает ему голову</td></tr>
+<tr><td>9A</td><td>Взята середина 3-8 с: ракета падает, красный свет на лицах</td></tr>
+<tr><td>10A</td><td>Обрезан до 2,9 с: дальше клапан кармана дёргается</td></tr>
+<tr><td>14B</td><td>Обрезан до 8,5 с: дальше буква «Р» упирается в край кадра</td></tr>
+<tr><td>Заметил</td><td>Мяч в клипе 8 тёмный кожаный, в клипах 9 и 11 белый футбольный. Так нарисовала Arena, на монтаже не исправить</td></tr>
+</table>
+</div><script>
+document.querySelectorAll("video").forEach(m=>m.addEventListener("play",()=>document.querySelectorAll("video").forEach(o=>{if(o!==m)o.pause()})));
+document.querySelectorAll("button[data-c]").forEach(b=>b.onclick=()=>{const t=document.getElementById(b.dataset.c).textContent;
+(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>{b.textContent="Скопировано ✔"},()=>prompt("Скопируй вручную:",t));});
+</script></body></html>
